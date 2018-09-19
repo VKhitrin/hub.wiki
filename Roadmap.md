@@ -4,6 +4,7 @@ Planned:
 - Dynamic config override using localStorage
 - Dynamic theme override using Javascript
 - Clock format support (12H/24H)
+- Custom date format support
 
 Considering:
 
