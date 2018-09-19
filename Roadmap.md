@@ -1,4 +1,4 @@
-Planned:
+### Planned:
 - Code refactoring
 - Hub menu
 - Dynamic config override using localStorage
@@ -6,9 +6,10 @@ Planned:
 - Clock format support (12H/24H)
 - Custom date format support
 
-Considering:
+### Considering:
+- Fancy scrollbar
 
-Done:
+### Done:
 - Query context [(Introduced in version 0.0.2)](https://github.com/VKhitrin/hub/releases/tag/0.0.2)
 - Help menu [(Introduced in version 0.0.3)](https://github.com/VKhitrin/hub/releases/tag/0.0.3)
 - Display current configuration [(Introduced in version 0.0.4)](https://github.com/VKhitrin/hub/releases/tag/0.0.4)
