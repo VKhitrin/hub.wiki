@@ -7,6 +7,7 @@
 
 ### Considering:
 - Fancy scrollbar
+- Logging misconfiguration details inside a special menu instead of browser's console
 
 ### Done:
 - Query context [(Introduced in version 0.0.2)](https://github.com/VKhitrin/hub/releases/tag/0.0.2)
